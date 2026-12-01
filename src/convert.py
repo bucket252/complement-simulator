@@ -89,3 +89,4 @@ def get_codes(num, bits):
         "fan_list": fan_list,
         "bu_list": bu_list
     }
+#经过极限测试，确认无bug
