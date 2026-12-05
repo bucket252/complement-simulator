@@ -23,7 +23,7 @@
 | 姓名 | GitHub 用户名 | 负责模块 |
 | :--- | :--- | :--- |
 | 张伊涵| bucket252 | 组长、总装集成、PR审查、冲突解决 |
-| 孙亚楠 |syn-333| 核心算法A：原反补码转换（convert.py） |
+| 孙雅楠 |syn-333| 核心算法A：原反补码转换（convert.py） |
 | 林飞飞 | linfeifei11 | 核心算法B：加减法与溢出（calc.py） |
 | 姚欣婷 |yaoxinting |UI 界面开发与逻辑拼装（ui.py）   |
 | 王晨曦| wangchenxi97707354 |文档主编、AI日志收集（md文档） |
